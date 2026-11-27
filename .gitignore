@@ -1,0 +1,26 @@
+# Dependências do Node.js
+node_modules/
+
+# Arquivos temporários
+*.log
+npm-debug.log*
+
+# React
+clientes/livros-react/build/
+
+# Next.js
+clientes/livros-next/.next/
+clientes/livros-next/out/
+
+# Angular
+clientes/livros-angular/.angular/
+clientes/livros-angular/dist/
+
+# Arquivos de ambiente e segurança
+.env
+.env.*
+!.env.example
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
